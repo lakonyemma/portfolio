@@ -5,8 +5,8 @@ An interactive portfolio built with **plain HTML, CSS, and JavaScript**. No fram
 ## Files
 
 - `index.html` — accessible HTML and site content
-- `styles.css` — layout, animation, dark/light themes, blue accents, and responsive styling
-- `script.js` — navigation, project details, keyboard shortcuts, filtering, themes, and inquiry form
+- `styles.css` — layout, animation, adaptive dark/light themes, futuristic engineering accents, and responsive styling
+- `script.js` — navigation, project details, keyboard shortcuts, project search and filters, themes, and inquiry form
 
 ## Run locally
 
@@ -28,11 +28,11 @@ The form currently **copies the inquiry text** and does not send email. To have 
 
 ## Photo
 
-No portrait has been uploaded to this repository, by request. A new photo can be integrated later.
+The About section includes a portrait placeholder. Replace it with a user-supplied professional portrait before public launch.
 
 ## Featured work
 
-Project entries live in the `PROJECTS` array in `script.js`. Some projects are private or in progress. Preview illustrations in the portfolio are stylized artwork, not product screenshots.
+The project directory groups all 33 repositories accessible in the GitHub account into 19 project cards. Private repositories appear as private source entries without public links. Project statuses distinguish development, coursework, learning, and published work. Preview illustrations are stylized artwork, not product screenshots.
 
 ## Notes
 
