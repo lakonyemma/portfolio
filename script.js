@@ -662,10 +662,10 @@ const PROJECTS = [
 ];
 
 const PAGE_ORDER = ['home', 'work', 'about', 'contact'];
-const PAGE_NAMES = {home: 'HOME', work: 'SELECTED WORK', about: 'ABOUT', contact: 'CONTACT'};
+const PAGE_NAMES = {home: 'HOME', work: 'ALL PROJECTS', about: 'ABOUT', contact: 'CONTACT'};
 const COMMANDS = [
   {id: 'home', label: 'Home', hint: 'Introduction', type: 'route'},
-  {id: 'work', label: 'Selected work', hint: 'Projects', type: 'route'},
+  {id: 'work', label: 'All projects', hint: 'GitHub project directory', type: 'route'},
   {id: 'about', label: 'About me', hint: 'Background & skills', type: 'route'},
   {id: 'contact', label: 'Contact', hint: 'Say hello', type: 'route'},
   {id: 'theme', label: 'Switch color theme', hint: 'Light / dark', type: 'action'}
