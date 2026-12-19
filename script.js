@@ -8,80 +8,657 @@ const CONTACT_EMAIL = '';
 
 const PROJECTS = [
   {
-    id: 'taskly', name: 'Taskly',
-    subtitle: 'A smarter way to get work done',
-    category: ['web', 'systems'], label: 'FULL STACK WEB APP', year: '2026',
-    description: 'A task and team management platform for organizing projects, people, deadlines and everyday work. It brings together collaborative workspaces, task tracking, notifications and productivity reporting.',
-    highlights: ['Task and workspace management', 'Team collaboration and roles', 'Reminders and notifications', 'Offline first productivity tools'],
-    stack: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma'],
-    repositories: [{label:'Taskly source code',url:'https://github.com/lakonyemma/TaskManager'}],
-    preview: '<h4>Today’s overview</h4><div class="tiny-row"><div class="tiny-card"><b></b><i></i></div><div class="tiny-card"><b></b><i></i></div><div class="tiny-card"><b></b><i></i></div></div>'
-  },
-  {
-    id: 'workwise', name: 'Workwise',
-    subtitle: 'Intelligent task and workload management',
-    category: ['web', 'systems'], label: 'TEAM MANAGEMENT SYSTEM', year: '2026',
-    description: 'A role based task allocation and workload management system for Khan Associates. It is being developed across separate frontend and backend repositories, with a public ASP.NET Core implementation and additional private coursework components.',
-    highlights: ['Admin, supervisor and employee workflows', 'Task creation, allocation and progress tracking', 'Workload dashboards and reporting', 'Separate frontend and backend architecture'],
-    stack: ['ASP.NET Core MVC', 'C#', 'Entity Framework Core', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
-    repositories: [
-      {label:'Public Workwise implementation',url:'https://github.com/lakonyemma/New'},
-      {label:'Workwise frontend',private:true},
-      {label:'Workwise backend',private:true}
+    "id": "taskly",
+    "name": "Taskly",
+    "subtitle": "Task and team management platform",
+    "category": [
+      "web",
+      "systems"
     ],
-    preview: '<h4>Team workload</h4><div class="graph-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>'
-  },
-
-  {
-    id: 'shevault', name: 'SheVault',
-    subtitle: 'A digital workspace for group savings',
-    category: ['web', 'systems'], label: 'FULL STACK WEB PLATFORM', year: '2026',
-    description: 'A savings group management platform covering members, recurring contribution cycles, meetings, notifications and mobile money collection workflows. The frontend and REST API are maintained in separate repositories.',
-    highlights: ['Member and group management', 'Weekly contribution ledger and reports', 'Meetings, attendance and notifications', 'Mobile Money collection integration layer and audit trail'],
-    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Django', 'Django REST Framework', 'PostgreSQL', 'Redis'],
-    repositories: [
-      {label:'SheVault frontend',url:'https://github.com/lakonyemma/shevault-frontend'},
-      {label:'SheVault backend API',url:'https://github.com/lakonyemma/shevault-backend'}
+    "label": "FULL STACK PLATFORM",
+    "status": "In development",
+    "year": "2026",
+    "description": "A task and team management platform for workspaces, assignments, deadlines, collaboration, notifications and productivity reporting.",
+    "highlights": [
+      "Task and workspace management",
+      "Team collaboration and role permissions",
+      "Recurring tasks and reminders",
+      "Offline access and synchronisation"
     ],
-    preview: '<h4>Group overview</h4><div class="vault-balance">TOTAL CONTRIBUTIONS <b>···</b></div><div class="vault-pills"><i></i><i></i><i></i></div>'
+    "stack": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Prisma"
+    ],
+    "repositories": [
+      {
+        "label": "TaskManager",
+        "url": "https://github.com/lakonyemma/TaskManager",
+        "private": true
+      },
+      {
+        "label": "Taskly-Platform",
+        "private": true
+      },
+      {
+        "label": "TasklyPlatform.-",
+        "private": true
+      }
+    ],
+    "preview": "<h4>Today’s overview</h4><div class=\"tiny-row\"><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div></div>"
   },
   {
-    id: 'campushub', name: 'Campus Hub',
-    subtitle: 'An academic companion for students',
-    category: ['mobile'], label: 'ANDROID APP', year: '2026',
-    description: 'An Android first student companion focused on academic organization, timetables, assignment progress and study materials. Its roadmap includes a contextual assistant that can work with selected course PDFs.',
-    highlights: ['Academic dashboard and timetable', 'Assignment progress tracking', 'Study workspace and PDF selection', 'Contextual study assistant roadmap'],
-    stack: ['React Native', 'Expo', 'JavaScript', 'Android'],
-    repositories: [{label:'Campus Hub source code',url:'https://github.com/lakonyemma/Campus-Hub'}],
-    preview: '<h4>Your study space</h4><div class="campus-timetable"><i></i><i></i><i></i></div>'
+    "id": "workwise",
+    "name": "Workwise",
+    "subtitle": "Role-based task allocation and workload management",
+    "category": [
+      "web",
+      "systems"
+    ],
+    "label": "BUSINESS MANAGEMENT SYSTEM",
+    "status": "In development",
+    "year": "2026",
+    "description": "A role-based task allocation and workload management system with separate frontend and backend implementations across several repositories. Development includes ASP.NET MVC, APIs, MySQL and workflow planning.",
+    "highlights": [
+      "Admin, supervisor and employee workspaces",
+      "Task creation and allocation workflows",
+      "Workload dashboards and reports",
+      "Multiple implementation tracks"
+    ],
+    "stack": [
+      "ASP.NET Core",
+      "ASP.NET MVC 5",
+      "C#",
+      "Entity Framework Core",
+      "MySQL",
+      "JavaScript"
+    ],
+    "repositories": [
+      {
+        "label": "Workwise-Frontend",
+        "private": true
+      },
+      {
+        "label": "WorkWise-Backend",
+        "private": true
+      },
+      {
+        "label": "SmartTask-Frontend",
+        "private": true
+      },
+      {
+        "label": "SmartTask-Backend",
+        "private": true
+      },
+      {
+        "label": "New",
+        "url": "https://github.com/lakonyemma/New"
+      }
+    ],
+    "preview": "<h4>Team workload</h4><div class=\"graph-bars\"><i></i><i></i><i></i><i></i><i></i><i></i></div>"
   },
   {
-    id: 'commandcenter', name: 'Lakony Command Center',
-    subtitle: 'An Android workspace for everyday operations',
-    category: ['mobile', 'systems'], label: 'ANDROID PRODUCTIVITY APP', year: '2026',
-    description: 'A custom Android command center that brings together a dashboard, local tasks, notifications and dedicated spaces for calendar, inbox, developer tools, devices and finance planning. External services remain integration surfaces until authorized connections are configured.',
-    highlights: ['Unified dashboard and Control Center', 'Offline first tasks and notifications', 'Calendar, inbox and developer workspaces', 'Finance planning and integration surfaces'],
-    stack: ['Kotlin', 'Jetpack Compose', 'Android', 'Gradle'],
-    repositories: [{label:'Command Center source code',url:'https://github.com/lakonyemma/Command-center'}],
-    preview: '<h4>CONTROL CENTER</h4><div class="tiny-row"><div class="tiny-card"><b></b><i></i></div><div class="tiny-card"><b></b><i></i></div><div class="tiny-card"><b></b><i></i></div></div>'
+    "id": "shevault",
+    "name": "SheVault",
+    "subtitle": "Savings group management platform",
+    "category": [
+      "web",
+      "systems"
+    ],
+    "label": "FULL STACK WEB PLATFORM",
+    "status": "In development",
+    "year": "2026",
+    "description": "A savings group management platform for members, contribution cycles, meetings, notifications, Mobile Money collection workflows and audit records.",
+    "highlights": [
+      "Member and group management",
+      "Contribution ledger and reporting",
+      "Meetings and attendance",
+      "Mobile Money integration layer"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Django",
+      "Django REST Framework",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "repositories": [
+      {
+        "label": "shevault-frontend",
+        "url": "https://github.com/lakonyemma/shevault-frontend"
+      },
+      {
+        "label": "shevault-backend",
+        "url": "https://github.com/lakonyemma/shevault-backend"
+      }
+    ],
+    "preview": "<h4>Group overview</h4><div class=\"vault-balance\">TOTAL CONTRIBUTIONS <b>···</b></div><div class=\"vault-pills\"><i></i><i></i><i></i></div>"
   },
   {
-    id: 'mpkminingsarl', name: 'MPK Mining SARL',
-    subtitle: 'A corporate website for a mining company',
-    category: ['web'], label: 'CORPORATE WEBSITE', year: '2026',
-    description: 'A responsive corporate website for MPK Mining SARL, presenting its company profile, mining and mineral processing focus, and buyer enquiry information through a gold-led visual identity.',
-    highlights: ['Responsive corporate website', 'Company and service information', 'Seven language interface', 'Buyer enquiry email flow'],
-    stack: ['HTML', 'CSS', 'JavaScript', 'Responsive Web Design'],
-    repositories: [{label:'MPK Mining SARL website',url:'https://github.com/lakonyemma/mpkminingsarl'}],
-    preview: '<h4>MPK MINING SARL</h4><div class="mine-dashboard"><span>GOLD · MINING · TRADE</span><b>Built on value.</b><i></i><i></i><i></i></div>'
+    "id": "jarvis",
+    "name": "JARVIS",
+    "subtitle": "Hybrid personal AI assistant for Android and Windows",
+    "category": [
+      "mobile",
+      "systems"
+    ],
+    "label": "AI ASSISTANT",
+    "status": "In development",
+    "year": "2026",
+    "description": "A cross-platform personal assistant with Android and Windows clients, shared logic, local and cloud model routing, secure sessions and encrypted conversation storage.",
+    "highlights": [
+      "Android and Windows applications",
+      "Hybrid local and cloud AI routing",
+      "Device-bound authentication sessions",
+      "Encrypted conversation storage at rest"
+    ],
+    "stack": [
+      "React Native",
+      "Expo",
+      "Tauri",
+      "React",
+      "TypeScript",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "repositories": [
+      {
+        "label": "Jvs",
+        "private": true
+      }
+    ],
+    "preview": "<h4>JARVIS SYSTEMS</h4><div class=\"graph-bars\"><i></i><i></i><i></i><i></i><i></i><i></i></div>"
   },
-
-
-
-
-
-
-
+  {
+    "id": "fieldgrid",
+    "name": "FIELDGRID",
+    "subtitle": "Operations platform for field-based organisations",
+    "category": [
+      "web",
+      "systems"
+    ],
+    "label": "OPERATIONS PLATFORM",
+    "status": "In development",
+    "year": "2026",
+    "description": "A secure operations management platform for infrastructure, utilities, development programmes and field operations. The product direction covers projects, workforce, assets, work orders, inspections, incidents, inventory and reporting with offline synchronisation.",
+    "highlights": [
+      "Project and workforce operations",
+      "Assets, work orders and inspections",
+      "Incident and inventory records",
+      "Offline field data synchronisation"
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Auth0",
+      "Render"
+    ],
+    "repositories": [
+      {
+        "label": "FIELDGRID",
+        "private": true
+      }
+    ],
+    "preview": "<h4>FIELD OPERATIONS</h4><div class=\"tiny-row\"><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div></div>"
+  },
+  {
+    "id": "kay",
+    "name": "Kay",
+    "subtitle": "Technology-focused web platform",
+    "category": [
+      "web"
+    ],
+    "label": "WEB PLATFORM",
+    "status": "In development",
+    "year": "2026",
+    "description": "A technology website project with a modern responsive interface, team information and opportunity-focused navigation.",
+    "highlights": [
+      "Responsive technology website",
+      "Team and company information",
+      "Internship and opportunity sections",
+      "Sign-up and login entry points"
+    ],
+    "stack": [
+      "Web development",
+      "Frontend engineering"
+    ],
+    "repositories": [
+      {
+        "label": "Kay",
+        "private": true
+      }
+    ],
+    "preview": "<h4>KAY / TECHNOLOGY</h4><div class=\"graph-bars\"><i></i><i></i><i></i><i></i><i></i><i></i></div>"
+  },
+  {
+    "id": "campushub",
+    "name": "Campus Hub",
+    "subtitle": "Academic companion with contextual AI assistance",
+    "category": [
+      "mobile",
+      "systems"
+    ],
+    "label": "ANDROID APPLICATION",
+    "status": "In development",
+    "year": "2026",
+    "description": "An Android-first academic companion for timetables, assignments, study materials and a contextual assistant that works with selected course documents.",
+    "highlights": [
+      "Academic dashboard and timetable",
+      "Assignment progress tracking",
+      "PDF study workspace",
+      "Contextual study assistant roadmap"
+    ],
+    "stack": [
+      "React Native",
+      "Expo",
+      "JavaScript",
+      "Android"
+    ],
+    "repositories": [
+      {
+        "label": "Campus-Hub",
+        "url": "https://github.com/lakonyemma/Campus-Hub"
+      }
+    ],
+    "preview": "<h4>YOUR STUDY SPACE</h4><div class=\"campus-timetable\"><i></i><i></i><i></i></div>"
+  },
+  {
+    "id": "commandcenter",
+    "name": "Lakony Command Center",
+    "subtitle": "Android command centre for everyday operations",
+    "category": [
+      "mobile",
+      "systems"
+    ],
+    "label": "ANDROID PRODUCTIVITY APP",
+    "status": "In development",
+    "year": "2026",
+    "description": "An Android command centre bringing together tasks, notifications, calendar, inbox, developer tools, devices, systems and finance planning. External integrations require approved access and credentials.",
+    "highlights": [
+      "Unified dashboard and control centre",
+      "Offline-first tasks and notifications",
+      "Calendar, inbox and developer workspaces",
+      "Secure integration surfaces"
+    ],
+    "stack": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Android",
+      "Gradle"
+    ],
+    "repositories": [
+      {
+        "label": "Command-center",
+        "url": "https://github.com/lakonyemma/Command-center"
+      }
+    ],
+    "preview": "<h4>CONTROL CENTER</h4><div class=\"tiny-row\"><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div></div>"
+  },
+  {
+    "id": "mt5bot",
+    "name": "Personal MT5 Trading Bot",
+    "subtitle": "MetaTrader 5 strategy and account automation",
+    "category": [
+      "systems"
+    ],
+    "label": "TRADING AUTOMATION",
+    "status": "Private project",
+    "year": "2026",
+    "description": "A personal MetaTrader 5 trading assistant focused on order-block setups, market structure, account-aware symbol detection, risk controls and broker execution safeguards.",
+    "highlights": [
+      "Order-block based setup detection",
+      "Account and symbol detection",
+      "Risk-aware position sizing",
+      "Signal and execution safeguards"
+    ],
+    "stack": [
+      "Python",
+      "MetaTrader 5",
+      "Ruff",
+      "pytest"
+    ],
+    "repositories": [
+      {
+        "label": "bot",
+        "private": true
+      }
+    ],
+    "preview": "<h4>MT5 / STRATEGY ENGINE</h4><div class=\"graph-bars\"><i></i><i></i><i></i><i></i><i></i><i></i></div>"
+  },
+  {
+    "id": "mpk",
+    "name": "MPK Mining SARL",
+    "subtitle": "Corporate website for a mining company",
+    "category": [
+      "web"
+    ],
+    "label": "CORPORATE WEBSITE",
+    "status": "Published project",
+    "year": "2026",
+    "description": "A responsive corporate website presenting the company profile, mining and mineral processing focus, multilingual content and buyer enquiry information.",
+    "highlights": [
+      "Responsive corporate website",
+      "Seven-language interface",
+      "Company and service information",
+      "Buyer enquiry email flow"
+    ],
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "repositories": [
+      {
+        "label": "mpkminingsarl",
+        "url": "https://github.com/lakonyemma/mpkminingsarl"
+      }
+    ],
+    "preview": "<h4>MPK MINING SARL</h4><div class=\"mine-dashboard\"><span>GOLD · MINING · TRADE</span><b>Built on value.</b><i></i><i></i><i></i></div>"
+  },
+  {
+    "id": "campuswars",
+    "name": "Campus Wars",
+    "subtitle": "Campus competition and party gaming platform",
+    "category": [
+      "web",
+      "mobile"
+    ],
+    "label": "GAMING PLATFORM",
+    "status": "Early development",
+    "year": "2026",
+    "description": "A social competitive gaming platform combining campus-versus-campus competition, solo challenges, party games and campus leagues. The first milestone focuses on a browser-based lobby and API foundation.",
+    "highlights": [
+      "Solo and party game modes",
+      "Campus league concept",
+      "Web lobby and API foundation",
+      "Future mobile client planned"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Django",
+      "Django Channels"
+    ],
+    "repositories": [
+      {
+        "label": "campuswars",
+        "url": "https://github.com/lakonyemma/campuswars"
+      }
+    ],
+    "preview": "<h4>CAMPUS LEAGUE</h4><div class=\"graph-bars\"><i></i><i></i><i></i><i></i><i></i><i></i></div>"
+  },
+  {
+    "id": "blackout",
+    "name": "Project Blackout",
+    "subtitle": "Cooperative survival-horror game prototype",
+    "category": [
+      "web",
+      "mobile"
+    ],
+    "label": "3D GAME PROTOTYPE",
+    "status": "Early development",
+    "year": "2026",
+    "description": "A web-first survival-horror prototype set in a derelict research facility. The initial gameplay milestone centres on exploration, restoring emergency power, avoiding a threat and reaching extraction.",
+    "highlights": [
+      "First-person exploration",
+      "Objective-based escape loop",
+      "Three-dimensional browser experience",
+      "Cooperative multiplayer on roadmap"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Three.js",
+      "React Three Fiber"
+    ],
+    "repositories": [
+      {
+        "label": "projectblackout",
+        "url": "https://github.com/lakonyemma/projectblackout"
+      }
+    ],
+    "preview": "<h4>PROJECT BLACKOUT</h4><div class=\"graph-bars\"><i></i><i></i><i></i><i></i><i></i><i></i></div>"
+  },
+  {
+    "id": "student-system",
+    "name": "Offline Student Management System",
+    "subtitle": "Offline academic records and student services",
+    "category": [
+      "systems"
+    ],
+    "label": "UWP DESKTOP APPLICATION",
+    "status": "Coursework project",
+    "year": "2026",
+    "description": "A single integrated Windows application for offline student academic information and service requests, with login, student hub, academic, fees and student service areas.",
+    "highlights": [
+      "Offline student login",
+      "Academic and fees sections",
+      "Student service request flow",
+      "Local sample data"
+    ],
+    "stack": [
+      "C#",
+      "XAML",
+      "UWP",
+      "Visual Studio"
+    ],
+    "repositories": [
+      {
+        "label": "OfflineStudentManagementSystem-",
+        "url": "https://github.com/lakonyemma/OfflineStudentManagementSystem-"
+      },
+      {
+        "label": "OfflineStudentSystem",
+        "private": true
+      }
+    ],
+    "preview": "<h4>STUDENT HUB</h4><div class=\"tiny-row\"><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div></div>"
+  },
+  {
+    "id": "sacco",
+    "name": "SACCO Staff Management Portal",
+    "subtitle": "Staff authentication and service dashboard",
+    "category": [
+      "systems"
+    ],
+    "label": "UWP COURSEWORK SYSTEM",
+    "status": "Coursework project",
+    "year": "2026",
+    "description": "A Windows desktop coursework project with staff login, role-based dashboard sections, service navigation, reports and local SQL Server integration.",
+    "highlights": [
+      "Staff login and validation",
+      "Role-aware home dashboard",
+      "Member, loan and report sections",
+      "SQL Server data layer"
+    ],
+    "stack": [
+      "C#",
+      "XAML",
+      "UWP",
+      "SQL Server"
+    ],
+    "repositories": [
+      {
+        "label": "Assignment-7-",
+        "url": "https://github.com/lakonyemma/Assignment-7-"
+      }
+    ],
+    "preview": "<h4>SACCO OPERATIONS</h4><div class=\"graph-bars\"><i></i><i></i><i></i><i></i><i></i><i></i></div>"
+  },
+  {
+    "id": "whatsapp",
+    "name": "WhatsApp Clone Assignment",
+    "subtitle": "Local chat interface simulation",
+    "category": [
+      "systems"
+    ],
+    "label": "UWP COURSEWORK",
+    "status": "Coursework project",
+    "year": "2026",
+    "description": "A local UWP chat simulation implementing account creation, login, contact management, simulated replies, media selection and theme settings. It does not connect to WhatsApp or send email.",
+    "highlights": [
+      "Local sign-up and login flow",
+      "Contact and chat interface",
+      "Image picker integration",
+      "Light and dark themes"
+    ],
+    "stack": [
+      "C#",
+      "XAML",
+      "UWP"
+    ],
+    "repositories": [
+      {
+        "label": "WhatsApp",
+        "url": "https://github.com/lakonyemma/WhatsApp"
+      }
+    ],
+    "preview": "<h4>MESSAGES</h4><div class=\"tiny-row\"><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div></div>"
+  },
+  {
+    "id": "uwp-labs",
+    "name": "UWP Learning Projects",
+    "subtitle": "Small desktop application and authentication exercises",
+    "category": [
+      "systems"
+    ],
+    "label": "LEARNING REPOSITORIES",
+    "status": "Learning projects",
+    "year": "2024–2026",
+    "description": "A collection of smaller Windows application exercises covering authentication, registration, file picking, resources and quiz workflows. Some repositories contain no README or public project summary.",
+    "highlights": [
+      "Login and registration exercises",
+      "File picker and resource handling",
+      "Quiz application experiments",
+      "C# and XAML practice"
+    ],
+    "stack": [
+      "C#",
+      "XAML",
+      "UWP",
+      "Visual Studio"
+    ],
+    "repositories": [
+      {
+        "label": "Login-Usingdatabase",
+        "url": "https://github.com/lakonyemma/Login-Usingdatabase"
+      },
+      {
+        "label": "loginasuseruwp",
+        "private": true
+      },
+      {
+        "label": "resourcesuwp",
+        "private": true
+      },
+      {
+        "label": "FilePicking",
+        "private": true
+      },
+      {
+        "label": "Registeruser",
+        "url": "https://github.com/lakonyemma/Registeruser"
+      },
+      {
+        "label": "QuizApplication26",
+        "private": true
+      },
+      {
+        "label": "SMS",
+        "url": "https://github.com/lakonyemma/SMS"
+      }
+    ],
+    "preview": "<h4>WINDOWS APP LABS</h4><div class=\"tiny-row\"><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div></div>"
+  },
+  {
+    "id": "book26",
+    "name": "Book 26",
+    "subtitle": "Private repository",
+    "category": [
+      "systems"
+    ],
+    "label": "PRIVATE REPOSITORY",
+    "status": "Details not documented",
+    "year": "2026",
+    "description": "A private GitHub repository. Its project purpose and implementation details are not documented in the repository README.",
+    "highlights": [
+      "Private repository",
+      "Project details pending review"
+    ],
+    "stack": [
+      "Not specified"
+    ],
+    "repositories": [
+      {
+        "label": "Book_26",
+        "private": true
+      }
+    ],
+    "preview": "<h4>PRIVATE WORKSPACE</h4><div class=\"tiny-row\"><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div></div>"
+  },
+  {
+    "id": "smarttask-baker",
+    "name": "SmartTask Baker",
+    "subtitle": "Empty repository reserved for future work",
+    "category": [
+      "systems"
+    ],
+    "label": "EMPTY REPOSITORY",
+    "status": "Not started",
+    "year": "2026",
+    "description": "A public repository with no source files or project documentation yet.",
+    "highlights": [
+      "Repository created",
+      "Implementation not yet present"
+    ],
+    "stack": [
+      "Not specified"
+    ],
+    "repositories": [
+      {
+        "label": "SmartTask-Baker",
+        "url": "https://github.com/lakonyemma/SmartTask-Baker"
+      }
+    ],
+    "preview": "<h4>PROJECT SLOT</h4><div class=\"tiny-row\"><div class=\"tiny-card\"><b></b><i></i></div><div class=\"tiny-card\"><b></b><i></i></div></div>"
+  },
+  {
+    "id": "portfolio",
+    "name": "Personal Portfolio",
+    "subtitle": "Professional engineering and software portfolio",
+    "category": [
+      "web"
+    ],
+    "label": "PERSONAL WEBSITE",
+    "status": "Current redesign",
+    "year": "2026",
+    "description": "A responsive personal portfolio presenting software engineering work, engineering interests, technical skills and professional contact information.",
+    "highlights": [
+      "Adaptive light and dark themes",
+      "Interactive project directory",
+      "Project detail panels",
+      "Accessible navigation and contact section"
+    ],
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "repositories": [
+      {
+        "label": "portfolio",
+        "url": "https://github.com/lakonyemma/portfolio"
+      }
+    ],
+    "preview": "<h4>ENGINEERING PORTFOLIO</h4><div class=\"graph-bars\"><i></i><i></i><i></i><i></i><i></i><i></i></div>"
+  }
 ];
 
 const PAGE_ORDER = ['home', 'work', 'about', 'contact'];
@@ -98,6 +675,7 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 let currentPage = 'home';
 let currentFilter = 'all';
+let currentSearch = '';
 let lastFocusedElement = null;
 let toastTimeout;
 let commandSelected = 0;
@@ -221,11 +799,11 @@ function sceneMarkup(project) {
 }
 
 function renderProjects() {
-  const shown = PROJECTS.filter(project => currentFilter === 'all' || project.category.includes(currentFilter));
+  const shown = PROJECTS.filter(project => (currentFilter === 'all' || project.category.includes(currentFilter)) && `${project.name} ${project.subtitle} ${project.description} ${project.stack.join(' ')} ${project.status}`.toLowerCase().includes(currentSearch));
   $('#projects-grid').innerHTML = shown.map(project => `
     <a class="project-card" href="#work" data-project="${project.id}" aria-label="Explore ${project.name} project details">
       ${sceneMarkup(project)}
-      <div class="project-info"><div><h3>${project.name}</h3><p>${project.subtitle}</p></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+      <div class="project-info"><div><h3>${project.name}</h3><p>${project.subtitle}</p><span class="project-status">${project.status}</span></div><span class="project-arrow" aria-hidden="true">↗</span></div>
     </a>`).join('');
   $$('.filter-pill').forEach(pill => {
     const active = pill.dataset.filter === currentFilter;
@@ -246,7 +824,7 @@ function openModal(id) {
     : '<p class="modal-private-note">Source repository is not publicly available.</p>';
   $('#modal-content').innerHTML = `
     <div class="modal-scene">${sceneMarkup(project)}</div>
-    <div class="modal-main"><div class="modal-meta"><span>PROJECT DETAILS</span><span>${project.year} · ${project.label}</span></div>
+    <div class="modal-main"><div class="modal-meta"><span>PROJECT DETAILS · ${project.status}</span><span>${project.year} · ${project.label}</span></div>
       <h2 id="modal-title">${project.name}<span style="color:var(--accent)">.</span></h2><p>${project.description}</p>
       <h3>WHAT IT COVERS</h3><div class="modal-points">${project.highlights.map(item => `<span>${item}</span>`).join('')}</div>
       <h3>TOOLS & TECHNOLOGIES</h3><div class="modal-tags">${project.stack.map(item => `<span>${item}</span>`).join('')}</div>
@@ -385,6 +963,7 @@ function setupEventHandlers() {
   $('#command-trigger').addEventListener('click', openCommand);
   $('#command-input').addEventListener('input', event => renderCommands(event.target.value));
   $('#contact-form').addEventListener('submit', handleContactForm);
+  $('#project-search')?.addEventListener('input', event => { currentSearch = event.target.value.trim().toLowerCase(); renderProjects(); });
   window.addEventListener('popstate', () => navigate(window.location.hash.slice(1), false));
   window.addEventListener('hashchange', () => navigate(window.location.hash.slice(1), false));
   document.addEventListener('keydown', event => {
