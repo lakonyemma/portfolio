@@ -800,12 +800,14 @@ function sceneMarkup(project) {
 
 function renderProjects() {
   const shown = PROJECTS.filter(project => (currentFilter === 'all' || project.category.includes(currentFilter)) && `${project.name} ${project.subtitle} ${project.description} ${project.stack.join(' ')} ${project.status}`.toLowerCase().includes(currentSearch));
-  $('#projects-grid').innerHTML = shown.map(project => `
+  const count = $('#project-count');
+  if (count) count.textContent = `${shown.length} PROJECTS · ${PROJECTS.reduce((sum, project) => sum + project.repositories.length, 0)} REPOSITORIES`; 
+  $('#projects-grid').innerHTML = shown.length ? shown.map(project => `
     <a class="project-card" href="#work" data-project="${project.id}" aria-label="Explore ${project.name} project details">
       ${sceneMarkup(project)}
       <div class="project-info"><div><h3>${project.name}</h3><p>${project.subtitle}</p><span class="project-status">${project.status}</span></div><span class="project-arrow" aria-hidden="true">↗</span></div>
-    </a>`).join('');
-  $$('.filter-pill').forEach(pill => {
+    </a>`).join('') : '<p class="project-empty">No projects match your search. Try another term.</p>';
+  $('.filter-pill').forEach(pill => {
     const active = pill.dataset.filter === currentFilter;
     pill.classList.toggle('is-selected', active);
     pill.setAttribute('aria-pressed', String(active));
