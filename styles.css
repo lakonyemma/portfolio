@@ -2109,3 +2109,5 @@ body[data-theme=light]{--bg:#f2f7fb;--panel:#ffffff;--panel-lift:#e5eff5;--fg:#1
 @media(max-width:900px){.home-layout{grid-template-columns:1fr;gap:15px}.hero-visual{height:390px;min-height:320px;max-width:620px;width:100%;margin:0 auto 22px}.hero-heading{font-size:clamp(58px,10vw,92px)}}
 @media(max-width:620px){.hero-visual{height:330px;min-height:290px;padding:14px}.hero-visual-top,.hero-visual-bottom{font-size:8px}.orbit-ring-b{width:98%}.project-tools{align-items:stretch}.project-search-wrap{width:100%}.projects-grid{grid-template-columns:1fr}.about-portrait-card{max-width:100%}.home-role{flex-wrap:wrap;line-height:1.7}}
 @media(prefers-reduced-motion:reduce){.orbit-ring,.orbit-ring-a,.orbit-ring-b,.orbit-ring-c{animation:none!important}}
+
+.project-empty{grid-column:1/-1;padding:35px 20px;border:1px dashed var(--line);color:var(--muted);text-align:center;font-size:13px}
